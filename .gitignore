@@ -1,0 +1,44 @@
+# Homework/Assignment PDFs
+318_Hw2.pdf
+*.pdf
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# ModelSim/Questa Sim files
+*.cr.mti
+*.mpf
+transcript
+vsim.wlf
+*.wlf
+*.vstf
+*.ini
+modelsim.ini
+
+# Compiled simulation libraries
+work/
+*/work/
+*_work/
+
+# Waveform files
+*.vcd
+*.saif
+*.vpd
+
+# Log files
+*.log
+*.rpt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
